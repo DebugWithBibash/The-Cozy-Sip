@@ -1,6 +1,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 :root{
+
     --goldcolor:#fff3df;
     --darkbrown : #A44522;
     --hovercolor:#7b3116;
@@ -25,7 +29,12 @@ header{
     background-color: #3a2b23;
     color:white;
     z-index: 10;
-    
+}
+
+.cozy-logo {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
 }
 
 /* This is the wrapper class whcih we will be using in all the elements so it will make their width 95% of the screen */
@@ -39,15 +48,26 @@ header{
     align-items: center;
    
 }
+/* design for footer */
+footer{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    background-color: #3a2b23;
+    color: white;
+    min-height: 200px;
+}
 
 /* Type selector ul to make links horizontally align and in the center of the section box */
 header nav ul{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 20px;
+    gap: 30px;
     font-size: 1.5rem;
     list-style: none;
+    margin-top: 30px;
+    font-weight: bolder;
 }
 /* Removes underline and blue color to the links in the navbar */
 nav ul li a{
@@ -79,6 +99,14 @@ nav ul li:hover{
     background-color: var(--hovercolor);
 }
 
+/* Linear background on main section */
+/* edit gustavo hernandez beans watermark*/ 
+main{
+    background-color: #eadece;
+    background-image: url("../images/watermark-beans.png");
+    background-size: 900px auto;
+    background-repeat: repeat;
+}
 /* main section */
 main{
     box-sizing: border-box;
@@ -91,7 +119,7 @@ main{
     justify-content: right;
     min-height: 75vh;
     padding: 40px;
-    background-image: url(../images/backgroundcoffee.jpg);
+    background-image: url(../images/cozy-cafe2.jpg);
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -313,8 +341,7 @@ p[class=person]{
 footer{
     display: grid;
     grid-template-rows: auto auto;
-    font-family: 'Times New Roman', Times, serif;
-    width: 100%;
+    font-family: "PT Sans", sans-serif;
     height: auto;
     box-sizing: border-box;
     background-color: #3a2b23;
@@ -327,18 +354,17 @@ footer > span{
     text-align: end;
     margin-right: 50px;
 }
-/* This only controls the links and the logo as a grid by making four columns */
+
+
 #footer-links{
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 40px;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 60px;
     padding: 40px 90px;
-    justify-content: center;
-    
+    justify-content: center;    
 }
 
-/* This sets the gap for all the links inside footer-links id */
-#footer-links> div{
+#footer-links > div{
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -346,26 +372,45 @@ footer > span{
 
 /* Increased space between each line makes the address look more better */
 #footer-links address{
-    line-height: 1.7;
+    line-height: 2.0;
 }
 /* This removes underline and sets font color to white for the a tags */
 #footer-links a{
     text-decoration: none;
-    color: white;
+    color: var(--goldcolor);
     font-size: 1.1rem;
 }
 /* Sets underline to the links while hovering */
 #footer-links a:hover{
-    text-decoration: underline rgba(212, 168, 110, 0.7);
+    text-decoration: underline rgba(255, 255, 255, 0.7);
 }
-
-/* Makes the h3 a little bigger and puts the dashed underline */
-#footer-links h3{
+#footer-links h3 {
     font-size: 1.4rem;
     font-weight: bold;
-    text-decoration: underline dashed;
-    
 }
+
+#footer-links img {
+    margin-top: auto; 
+    max-width: 100%;
+    height: auto;
+}
+
+#footer-links > div:nth-child(4) img {
+    width: 40px;
+    height: auto;
+}
+
+@media (max-width:1100px) {
+    #footer-links {
+        grid-template-columns: repeat(2, 2fr);
+    }
+}
+
+#footer-links > div:nth-child(4) div {
+    display: flex;
+    gap: 40px;
+}
+
 
 
 /* ---------order.html styles by Bibash ------------------------ */
@@ -501,66 +546,132 @@ footer > span{
 
 /* CSS By Gustavo For Menu */
 
-.menu{
+
+
+.hero-menu{
+    width: 100%;
+    height: 130px;
+    background-size: cover;
+    background-position: center;
+    background-image:
+    linear-gradient(to top, #eadece, transparent 20%),
+    url("../images/cozy-cafe.jpg");
+    padding: 150px 0 350px;
+    color:var(--goldcolor);
     text-align: center;
-    margin-bottom:150px;
+    font-weight: bold;
+    font-family: "Agrave Pro", cursive;
+    text-shadow: 4px 6px 6px rgba(43, 33, 28, 0.7);
+}
+
+.hero-menu p {
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+.hero-menu h2 {
+    text-transform: capitalize;
+    text-decoration: none;
+}
+
+.filter-btn {
+    margin-left: 30px;
+    background-color: var(--darkbrown);
+    color: var(--goldcolor);
+    padding: 10px 20px;
+    font-size: larger;
+    border-radius: 14px;
+    font-family: "Agrave Pro", cursive;
+    transition: transofrm 0.2s ease;
+    box-shadow: 0 4px 8px rgba(52, 19, 1, 0.753);
+}
+
+.filter-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(52, 19, 1, 0.753);
 }
 
 .item-img img{
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 14px;
-    margin-bottom: 10px;
     mask-image: linear-gradient(black,rgba(0, 0, 0, 0.87), transparent);
+    transition: transform 0.3s ease;
 }  
 
+.item-img {
+    overflow: hidden;
+    border-radius: 14px;
+    margin-bottom: 10px;
+}
+
 .category-section{
-    margin-bottom: 60px;
+    margin-top: 20px;
 }
 
 .category-title{
-    text-decoration: underline;
     margin-bottom: 40px;
     text-align: center;
+    color: #2B211C;
+    text-decoration: none;
+    text-shadow: 4px 2px 8px rgba(52, 19, 1, 0.462);
 }
 
 .item-grid{
     display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    flex-wrap: wrap;
-    padding: 20px;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap: 50px;
+
 }
 
 .item-card{
     border: 2px rgba(58, 43, 35, 1) solid;
-    flex: 1 1 250px;
+    flex: 0 1 250px;
     border-radius: 14px;
     display: flex;
     flex-direction: column;
     align-items: center;
     position: relative;
     background-color: black;
-    color:white;
-    }
+    color: var(--goldcolor)
+}
 
 .item-name{
     text-align: center;
     margin-bottom: 30px;
-    font-size: large;
+    font-size: larger;
     font-weight: 600;
     
 }
 
 .item-card p{
-   margin-bottom: 10px;
    width:80%;
    text-align: center;
+   margin-top: auto;
 }
 
+.item-card p:nth-child(3) {
+    color: #c68c59;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.item-card:hover img {
+   transform: scale(1.1);
+
+}
+
+.bean-divider {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+
 .item-price{
-    background-color: #a44522;
+    background-color: #C68B59;
     color: white;
     border-radius: 8px;
     padding: 4px 8px;
@@ -573,10 +684,3 @@ footer > span{
     font-size: larger;
     font-weight: 600;
 }
-
-
-.store-hours{
-    text-align: right;
-    padding: 10px 80px;
-}
-
