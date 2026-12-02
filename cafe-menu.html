@@ -1,175 +1,328 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Menu</title>
-    <link rel="stylesheet" href="css/styles.css">
-
-</head>
-<body>
-    
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="java.js" ></script>
+    <meta name="author" content="Gustavo Hernandez" />
+    <meta name="description" content="this is the menu for food" />
+  </head>
+  <body>
     <header>
-        <div class="wrapper heading">  
-        
-            <img src="images/cozy-logo.png" alt="the cozy sip logo" class="cozy-logo">
+      <div class="wrapper heading">
+        <img
+          src="images/cozy-logo.png"
+          alt="the cozy sip logo"
+          class="cozy-logo"
+        />
         <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="cafe-menu.html">Menu</a></li>
-                <li><a href="#">About Us</a></li>
-                <li><a href="order.html" id="order-btn">Order Now</a></li>
-            </ul>       
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cafe-menu.html">Menu</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="order.html" id="order-btn">Order Now</a></li>
+          </ul>
         </nav>
-        </div>
+      </div>
     </header>
 
     <main>
-        <section class="hero-menu">
-            <h2>your cozy corner of the world</h2>
-            <p>coffee, fresh bread, and breakfast inspired by flavors around the world. </p>
-        </section>
-        
-        <img src="images/bean-deco.png" alt="the cozy sip logo" class="bean-divider">
+      <section class="hero-menu">
+        <h2>your cozy corner of the world</h2>
+        <p>
+          coffee, fresh bread, and breakfast inspired by flavors around the
+          world.
+        </p>
+      </section>
 
-    <section class="category-section">
+      <button type="button" class="filter-btn" data-country="all">ALL</button>
+      <button type="button" class="filter-btn" data-country="nepal">
+        Nepal
+      </button>
+      <button type="button" class="filter-btn" data-country="morocco">
+        Morocco
+      </button>
+      <button type="button" class="filter-btn" data-country="mexico">
+        Mexico
+      </button>
+      <button type="button" class="filter-btn" data-country="united states">
+        United States
+      </button>
+
+      <img
+        src="images/bean-deco.png"
+        alt="the cozy sip logo"
+        class="bean-divider"
+      />
+
+      <section class="category-section">
         <h2 class="category-title">Coffee &mdash; A cup of comfort</h2>
         <div class="item-grid">
-            <div class="item-card">
-                <div class="item-img"><img src="images/nepal-coffee.jpg" alt="Himalayan Masala Coffee"></div>
-                <div class="item-name">Himalayan Masala Coffee</div>
-                <p>Rich brewed coffee blended with warm milk, caramom, cinnamon, and a touch
-                    of Himalayan-inspired spices.</p>
-                <span class="item-price">4.99</span>
+          <div class="item-card" data-country="nepal">
+            <div class="item-img">
+              <img
+                src="images/nepal-coffee.jpg"
+                alt="Himalayan Masala Coffee"
+              />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/moroccan-coffee.jpg" alt="Moroccan Spiced Coffee"></div>
-                <div class="item-name">Moroccan Spiced Coffee</div>
-                <p>Rich coffee infused with cinnamon,
-                    cardamom, ginger, and nutmeg by Moroccan spice traditions.</p>
-                <span class="item-price"> 4.99</span>
+            <div class="item-name">Himalayan Masala Coffee</div>
+            <p>120 kcal</p>
+            <p>
+              Rich brewed coffee blended with warm milk, caramom, cinnamon, and
+              a touch of Himalayan-inspired spices.
+            </p>
+            <span class="item-price">$4.99</span>
+          </div>
+          <div class="item-card" data-country="morocco">
+            <div class="item-img">
+              <img
+                src="images/moroccan-coffee.jpg"
+                alt="Moroccan Spiced Coffee"
+              />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/mexican-coffee.jpg" alt="caf&eacute; de Olla"></div>
-                <div class="item-name">Caf&eacute; de Olla</div>
-                <p>Traditional Mexican coffee brewed with cinnamon
-                    and sweet brown sugar for a rich, aromatic flavor.</p>
-                <span class="item-price"> 4.99</span>
+            <div class="item-name">Moroccan Spiced Coffee</div>
+            <p>15 kcal</p>
+            <p>
+              Rich coffee infused with cinnamon, cardamom, ginger, and nutmeg by
+              Moroccan spice traditions.
+            </p>
+            <span class="item-price"> $4.99</span>
+          </div>
+          <div class="item-card" data-country="mexico">
+            <div class="item-img">
+              <img src="images/mexican-coffee.jpg" alt="caf&eacute; de Olla" />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/american-coffee.jpg" alt="American Maple Bourbon Latte"></div>
-                <div class="item-name">American Maple Bourbon Latte</div>
-                <p> Rich espresso blended with Vermont maple syrup,
-                    steamed milk, and bourbon-style vanilla,
-                    finished with a hint of cinnamon.</p>
-                <span class="item-price"> 4.99</span>
+            <div class="item-name">Caf&eacute; de Olla</div>
+            <p>90 kcal</p>
+            <p>
+              Traditional Mexican coffee brewed with cinnamon and sweet brown
+              sugar for a rich, aromatic flavor.
+            </p>
+            <span class="item-price"> $4.99</span>
+          </div>
+          <div class="item-card" data-country="united states">
+            <div class="item-img">
+              <img
+                src="images/american-coffee.jpg"
+                alt="American Maple Bourbon Latte"
+              />
             </div>
+            <div class="item-name">American Maple Bourbon Latte</div>
+            <p>240 kcal</p>
+            <p>
+              Rich espresso blended with Vermont maple syrup, steamed milk, and
+              bourbon-style vanilla, finished with a hint of cinnamon.
+            </p>
+            <span class="item-price"> $4.99</span>
+          </div>
         </div>
-    </section>
+      </section>
 
-     <img src="images/bean-deco.png" alt="the cozy sip logo" class="bean-divider">
+      <img
+        src="images/bean-deco.png"
+        alt="the cozy sip logo"
+        class="bean-divider"
+      />
 
-
-    <section class="category-section">
-        <h2 class="category-title">From the oven &mdash; Breads &amp; Pastries</h2>
+      <section class="category-section">
+        <h2 class="category-title">
+          From the oven &mdash; Breads &amp; Pastries
+        </h2>
         <div class="item-grid">
-            <div class="item-card">
-                <div class="item-img"><img src="images/nepal-bread.jpg" alt="A traditional nepali bread"></div>
-                <div class="item-name">Sel Roti</div>
-                <p>Traditional Nepali sweet rice bread, golden and crispy on the outside with a soft, chewy center.</p>
-                <span class="item-price">$3.99</span>
+          <div class="item-card" data-country="nepal">
+            <div class="item-img">
+              <img
+                src="images/nepal-bread.jpg"
+                alt="A traditional nepali bread"
+              />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/moroccan-bread.jpg" alt="A Moroccan Flatbread"></div>
-                <div class="item-name">Honey Butter Msemen</div>
-                <p>Flaky Moroccan flatbread, pan-cooked until golden and served warm with melted butter and honey.</p>
-                <span class="item-price">$3.99</span>
+            <div class="item-name">Sel Roti</div>
+            <p>190 kcal</p>
+            <p>
+              Traditional Nepali sweet rice bread, golden and crispy on the
+              outside with a soft, chewy center.
+            </p>
+            <span class="item-price">$3.99</span>
+          </div>
+          <div class="item-card" data-country="morocco">
+            <div class="item-img">
+              <img src="images/moroccan-bread.jpg" alt="A Moroccan Flatbread" />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/mexican-bread.jpg" alt="Mexican bread"></div>
-                <div class="item-name">Vanilla Concha</div>
-                <p>Soft Mexican sweet bread topped with a delicate, crunchy vanilla sugar crust shaped like a seashell.</p>
-                <span class="item-price">$3.99</span>
+            <div class="item-name">Honey Butter Msemen</div>
+            <p>320 kcal</p>
+            <p>
+              Flaky Moroccan flatbread, pan-cooked until golden and served warm
+              with melted butter and honey.
+            </p>
+            <span class="item-price">$3.99</span>
+          </div>
+          <div class="item-card" data-country="mexico">
+            <div class="item-img">
+              <img src="images/mexican-bread.jpg" alt="Mexican bread" />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/american-bread.jpg" alt="A Maple Pecan Sticky Bun"></div>
-                <div class="item-name">Maple Pecan Sticky Bun</div>
-                <p>A soft, buttery cinnamon bun topped with toasted pecans and a rich Vermont-style maple glaze.</p>
-                <span class="item-price"> $3.99</span>
+            <div class="item-name">Vanilla Concha</div>
+            <p>380 kcal</p>
+            <p>
+              Soft Mexican sweet bread topped with a delicate, crunchy vanilla
+              sugar crust shaped like a seashell.
+            </p>
+            <span class="item-price">$3.99</span>
+          </div>
+          <div class="item-card" data-country="united states">
+            <div class="item-img">
+              <img
+                src="images/american-bread.jpg"
+                alt="A Maple Pecan Sticky Bun"
+              />
             </div>
+            <div class="item-name">Maple Pecan Sticky Bun</div>
+            <p>560 kcal</p>
+            <p>
+              A soft, buttery cinnamon bun topped with toasted pecans and a rich
+              Vermont-style maple glaze.
+            </p>
+            <span class="item-price"> $3.99</span>
+          </div>
         </div>
+      </section>
 
-    </section>
-    
-    <img src="images/bean-deco.png" alt="the cozy sip logo" class="bean-divider">
+      <img
+        src="images/bean-deco.png"
+        alt="the cozy sip logo"
+        class="bean-divider"
+      />
 
-
-    <section class="category-section">
-        <h2 class="category-title">Morning Favorites &mdash; Breakfast Sandwiches</h2>
+      <section class="category-section">
+        <h2 class="category-title">
+          Morning Favorites &mdash; Breakfast Sandwiches
+        </h2>
         <div class="item-grid">
-            <div class="item-card">
-                <div class="item-img"><img src="images/nepal-sandwich.jpg" alt="A Himalayan Sandwich"></div>
-                <div class="item-name">Himalayan Sunrise Sandwich</div>
-                <p>Golden toasted bread filled with fluffy eggs, Himalayan-spiced potatoes, and fresh herbs, finished with a creamy spiced mayo.</p>
-                <span class="item-price">6.99</span>
+          <div class="item-card" data-country="nepal">
+            <div class="item-img">
+              <img src="images/nepal-sandwich.jpg" alt="A Himalayan Sandwich" />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/moroccan-sandwich.jpg" alt="A Moroccan Sandwhich"></div>
-                <div class="item-name">Marrakech Morning Sandwich</div>
-                <p>Juicy Moroccan-spiced beef kefta paired with a perfectly cooked egg and rich tomato sauce, tucked inside warm, freshly toasted bread.</p>
-                <span class="item-price"> 6.99</span>
+            <div class="item-name">Himalayan Sunrise Sandwich</div>
+            <p>550 kcal</p>
+            <p>
+              Golden toasted bread filled with fluffy eggs, Himalayan-spiced
+              potatoes, and fresh herbs, finished with a creamy spiced mayo.
+            </p>
+            <span class="item-price">$6.99</span>
+          </div>
+          <div class="item-card" data-country="morocco">
+            <div class="item-img">
+              <img
+                src="images/moroccan-sandwich.jpg"
+                alt="A Moroccan Sandwhich"
+              />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/mexican-sandwhich.jpg" alt="Mexican Chorizo Sandwhich"></div>
-                <div class="item-name">Mexican Sunrise Torta</div>
-                <p>Savory Mexican chorizo, fluffy scrambled eggs, melted cheese, and creamy avocado layered inside a warm, toasted Mexican roll.</p>
-                <span class="item-price"> 6.99</span>
+            <div class="item-name">Marrakech Morning Sandwich</div>
+            <p>620 kcal</p>
+            <p>
+              Juicy Moroccan-spiced beef kefta paired with a perfectly cooked
+              egg and rich tomato sauce, tucked inside warm, freshly toasted
+              bread.
+            </p>
+            <span class="item-price"> $6.99</span>
+          </div>
+          <div class="item-card" data-country="mexico">
+            <div class="item-img">
+              <img
+                src="images/mexican-sandwhich.jpg"
+                alt="Mexican Chorizo Sandwhich"
+              />
             </div>
-            <div class="item-card">
-                <div class="item-img"><img src="images/american-sandwich.jpg" alt="A Maple American Sandwhich"></div>
-                <div class="item-name">Maple House Breakfast Sandwich</div>
-                <p>Crispy smoked bacon, a freshly cooked egg, and melted cheddar cheese on a buttery toasted brioche bun, finished with sweet maple butter.</p>
-                <span class="item-price"> 6.99</span>
+            <div class="item-name">Mexican Sunrise Torta</div>
+            <p>780 kcal</p>
+            <p>
+              Savory Mexican chorizo, fluffy scrambled eggs, melted cheese, and
+              creamy avocado layered inside a warm, toasted Mexican roll.
+            </p>
+            <span class="item-price"> $6.99</span>
+          </div>
+          <div class="item-card" data-country="united states">
+            <div class="item-img">
+              <img
+                src="images/american-sandwich.jpg"
+                alt="A Maple American Sandwhich"
+              />
             </div>
+            <div class="item-name">Maple House Breakfast Sandwich</div>
+            <p>680 kcal</p>
+            <p>
+              Crispy smoked bacon, a freshly cooked egg, and melted cheddar
+              cheese on a buttery toasted brioche bun, finished with sweet maple
+              butter.
+            </p>
+            <span class="item-price"> $6.99</span>
+          </div>
         </div>
-    </section>
-     <img src="images/bean-deco.png" alt="the cozy sip logo" class="bean-divider">
+      </section>
+      <img
+        src="images/bean-deco.png"
+        alt="the cozy sip logo"
+        class="bean-divider"
+      />
     </main>
 
- <footer>
-        <div id="footer-links">
-            <div>
-            <h3>Links</h3>
-            <a href="index.html">Home</a>
-            <a href="order.html">Order Your Food</a>
-            <a href="aboutus.html">Know About our Store</a>
-            <a href="cafe-menu.html">Our Menu</a>
-            <a href="#all-review">Reviews</a>
+    <footer>
+      <div id="footer-links">
+        <div>
+          <h3>Links</h3>
+          <a href="index.html">Home</a>
+          <a href="order.html">Order Your Food</a>
+          <a href="aboutus.html">Know About our Store</a>
+          <a href="cafe-menu.html">Our Menu</a>
+          <a href="#all-review">Reviews</a>
         </div>
 
-        <div class="our-location">
-            <h3>Our location</h3>
-            <address>
-                3321 Cedar Bay Street, <br>
-                Green Bay, WI 54216 <br>
-                Monday - Saturday
-            </address>
+        <div>
+          <h3>Our location</h3>
+          <address>
+            3321 Washington street, <br />
+            Green Bay, WI 54216 <br />
+            Monday - Saturday <br />
+            5:00 AM - 9:00pm
+          </address>
         </div>
 
-        <div class="touch">
-            <h3>Have Any Questions?</h3>
-            <a href="mailto:thecozysip@cafe.com">thecozysip@cafe.com</a>
-            <a href="tel:+9108002348">+9108002348</a>
+        <div>
+          <h3>Have Any Questions ?</h3>
+          <a href="mailto:thecozysip@cafe.com">thecozysip@cafe.com</a>
+          <a href="tel:+9108002348">+9108002348</a>
         </div>
-        <div class="logo">
-            <img src="images/Cozy Sip Café Mountain Logo.png" alt="Logo of The Cozy Sip" height="200" width="300">
-        </div>
-    </div>
+        <div>
+          <h3>Follow Us</h3>
 
-        <span>&copy 2026 Web Programming Group. All Rights Reserved</span>
+          <div>
+            <a href="https://www.facebook.com/">
+              <img
+                src="images/facebook-logo.svg"
+                alt="facebook logo"
+                width="60px"
+              />
+            </a>
+            <a href="https://www.instagram.com/">
+              <img
+                src="images/instagram-logo.svg"
+                alt="instagram logo"
+                width="60px"
+              />
+            </a>
+            <a href="https://www.tiktok.com/">
+              <img src="images/tiktok-logo.svg" alt="tiktok logo" width="60" />
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <img src="images/cozy-logo.png" />
+        </div>
+      </div>
+
+      <span>&copy 2026 Web Programming Group. All Rights Reserved</span>
     </footer>
-    
-</body>
-
+  </body>
 </html>

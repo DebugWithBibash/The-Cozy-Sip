@@ -1,6 +1,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 :root{
+
     --goldcolor:#fff3df;
     --darkbrown : #A44522;
     --hovercolor:#7b3116;
@@ -28,9 +32,9 @@ header{
 }
 
 .cozy-logo {
-    width: 250px;
+    width: 150px;
     max-width: 100%;
-    height: 150px;
+    height: auto;
 }
 
 /* This is the wrapper class whcih we will be using in all the elements so it will make their width 95% of the screen */
@@ -57,10 +61,10 @@ header nav ul{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 40px;
-    font-size: 2.0rem;
+    gap: 30px;
+    font-size: 1.5rem;
     list-style: none;
-    margin-top: 60px;
+    margin-top: 30px;
     font-weight: bolder;
 }
 /* Removes underline and blue color to the links in the navbar */
@@ -96,7 +100,7 @@ nav ul li:hover{
 /* Linear background on main section */
 /* edit gustavo hernandez beans watermark*/ 
 main{
-    background-color: #ffd29a;
+    background-color: #eadece;
     background-image: url("../images/watermark-beans.png");
     background-size: 900px auto;
     background-repeat: repeat;
@@ -309,13 +313,11 @@ p[class=person]{
 footer{
     display: grid;
     grid-template-rows: auto auto;
-    font-family: 'Times New Roman', Times, serif;
-    width: 100%;
+    font-family: "PT Sans", sans-serif;
     height: auto;
     box-sizing: border-box;
     background-color: #3a2b23;
     color: var(--goldcolor);
-
 }
 
 footer > span{
@@ -324,38 +326,59 @@ footer > span{
     margin-right: 50px;
 }
 
+
 #footer-links{
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 40px;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 60px;
     padding: 40px 90px;
-    justify-content: center;
-    
+    justify-content: center;    
 }
 
-#footer-links> div{
+#footer-links > div{
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
 #footer-links address{
-    line-height: 1.7;
+    line-height: 2.0;
 }
 #footer-links a{
     text-decoration: none;
-    color: white;
+    color: var(--goldcolor);
     font-size: 1.1rem;
 }
 #footer-links a:hover{
-    text-decoration: underline rgba(212, 168, 110, 0.7);
+    text-decoration: underline rgba(255, 255, 255, 0.7);
 }
-#footer-links h3{
+#footer-links h3 {
     font-size: 1.4rem;
     font-weight: bold;
-    text-decoration: underline dashed;
-    
 }
+
+#footer-links img {
+    margin-top: auto; 
+    max-width: 100%;
+    height: auto;
+}
+
+#footer-links > div:nth-child(4) img {
+    width: 40px;
+    height: auto;
+}
+
+@media (max-width:1100px) {
+    #footer-links {
+        grid-template-columns: repeat(2, 2fr);
+    }
+}
+
+#footer-links > div:nth-child(4) div {
+    display: flex;
+    gap: 40px;
+}
+
 
 
 /* ---------Contact.html styles by Bibash ------------------------ */
@@ -372,14 +395,14 @@ footer > span{
     background-size: cover;
     background-position: center;
     background-image:
-    linear-gradient(to top, #ffd29a, transparent 20%),
+    linear-gradient(to top, #eadece, transparent 20%),
     url("../images/cozy-cafe.jpg");
     padding: 150px 0 350px;
-    color:#FFF8ED;
+    color:var(--goldcolor);
     text-align: center;
     font-weight: bold;
     font-family: "Agrave Pro", cursive;
-    text-shadow: 2px 4px 6px rgba(43, 33, 28, 0.7);
+    text-shadow: 4px 6px 6px rgba(43, 33, 28, 0.7);
 }
 
 .hero-menu p {
@@ -389,16 +412,39 @@ footer > span{
 
 .hero-menu h2 {
     text-transform: capitalize;
+    text-decoration: none;
+}
+
+.filter-btn {
+    margin-left: 30px;
+    background-color: var(--darkbrown);
+    color: var(--goldcolor);
+    padding: 10px 20px;
+    font-size: larger;
+    border-radius: 14px;
+    font-family: "Agrave Pro", cursive;
+    transition: transofrm 0.2s ease;
+    box-shadow: 0 4px 8px rgba(52, 19, 1, 0.753);
+}
+
+.filter-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(52, 19, 1, 0.753);
 }
 
 .item-img img{
     width: 100%;
     height: 100%;
     object-fit: cover;
+    mask-image: linear-gradient(black,rgba(0, 0, 0, 0.87), transparent);
+    transition: transform 0.3s ease;
+}  
+
+.item-img {
+    overflow: hidden;
     border-radius: 14px;
     margin-bottom: 10px;
-    mask-image: linear-gradient(black,rgba(0, 0, 0, 0.87), transparent);
-}  
+}
 
 .category-section{
     margin-top: 20px;
@@ -409,25 +455,27 @@ footer > span{
     text-align: center;
     color: #2B211C;
     text-decoration: none;
+    text-shadow: 4px 2px 8px rgba(52, 19, 1, 0.462);
 }
 
 .item-grid{
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap:wrap;
+    justify-content: center;
     gap: 50px;
-    padding: 40px;
+
 }
 
 .item-card{
     border: 2px rgba(58, 43, 35, 1) solid;
-    flex: 1 1 250px;
+    flex: 0 1 250px;
     border-radius: 14px;
     display: flex;
     flex-direction: column;
     align-items: center;
     position: relative;
     background-color: black;
-    color:#FFF8ED;
+    color: var(--goldcolor)
 }
 
 .item-name{
@@ -442,6 +490,17 @@ footer > span{
    width:80%;
    text-align: center;
    margin-top: auto;
+}
+
+.item-card p:nth-child(3) {
+    color: #c68c59;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.item-card:hover img {
+   transform: scale(1.1);
+
 }
 
 .bean-divider {
@@ -465,10 +524,4 @@ footer > span{
     right:-8px;
     font-size: larger;
     font-weight: 600;
-}
-
-
-.store-hours{
-    text-align: right;
-    padding: 10px 80px;
 }
