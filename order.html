@@ -9,10 +9,10 @@
 </head>
 
 <body>
-     <header>
-        <div class="wrapper heading">             
+    <header>
+        <div class="wrapper heading">
             <div>
-            <img src="images/cozy-logo.png" alt="the cozy sip logo" class="cozy-logo" height="70" width="100">
+                <img src="images/cozy-logo.png" alt="the cozy sip logo" class="cozy-logo" height="70" width="100">
             </div>
             <nav>
                 <ul>
@@ -24,115 +24,174 @@
             </nav>
         </div>
     </header>
-
     <main>
-        <section class="orderForm wrapper">
-            <h1>Pre-Order Form</h1>
-            <form action="" method="post">
-                <div class="customerinformation">
-                    <h2>Your Information</h2>
-                    <div class="nameBox">
-                        <div class="firstname">
-                            <label for="fname">First Name</label> <br>
-                            <input type="text" name="fname" id="fname" placeholder="Type your first name" required>
+        <hero>
+            <section class="hero-order">
+                <div>
+                    <h1>Pre-Order Your Food</h1>
+                    <p>Skip the line and save your time.</p>
+                </div>
+
+                </p>
+            </section>
+        </hero>
+
+        <section class="wrapper order-containers">
+            <div class=" cont">
+                <h2 class="h2-order">Your Order</h2>
+                <h3>Select the food type</h3>
+                <div class="food-type">
+                    <div>Coffee</div>
+                    <div>Sandwich</div>
+                    <div>Bread</div>
+                </div>
+
+                <h3>Choose items</h3>
+                <div class="choose-items">
+                    <div class="item item1">
+                        <div class="c-img"><img src="images/nepal-coffee.jpg" width="150" height="150"
+                                alt="Picture of Himalayan Masala Coffee" title="Himalayan Masala Coffee"></div>
+                        <div class="details">
+                            <div class="name-price">
+                                <span> <strong>Himalayan Masala Coffee</strong></span><br>
+                                <span>$4.99</span>
+
+                            </div>
+                            
+                            <div class="quantity">
+                                <label for="qty">Quantity</label>
+                                <input type="number" name="order-quantity" id="qty" max="20" value="0" min="0">
+                            </div>
                         </div>
                         
-                        <div class="lastname">
-                            <label for="lname">Last Name</label> <br>
-                        <input type="text" name="lname" id="lname" placeholder="Type your last name" required>
-                        </div>
+
+
+                    </div>
+                    <div class="item item2">
+                        <div class="c-img"><img src="images/moroccan-coffee.jpg" width="150" height="150"
+                                alt="Picture of Moroccan spiced Coffee" title="Morrocan spiced Coffee"></div>
+                        <div class="details">
+                            <div class="name-price">
+                                <span><strong>Moroccan Spiced Coffee</strong></span><br>
+                                <span>$4.99</span>
+
+                            </div>
                         
+                            <div class="quantity">
+                                <label for="qty">Quantity</label>
+                                <input type="number" name="order-quantity" id="qty" max="20" value="0" min="0">
+                            </div>
+                       </div>
+
+
                     </div>
+                    <div class="item item3">
+                        <div class="c-img">
+                            <img src="images/mexican-coffee.jpg" alt="Image of Café de Olla" width="150" height="150"
+                                alt="Picture of Café de Olla" title="Café de Olla">
+                        </div>
+                        <div class="details">
+                            <div class="name-price">
+                                <span><strong>Café de Olla</strong></span><br>
+                                <span>$4.99</span>
 
-                    <div class="emailBox">
-                        <label for="email">Email</label> <br>
-                        <input type="email" id="email" placeholder="Example:- username@gmail.com" name="email" required>
+                            </div>
+                            
+                            <div class="quantity">
+                                <label for="qty">Quantity</label>
+                                <input type="number" name="order-quantity" id="qty" max="20" value="0" min="0">
+                            </div>
+                        </div>
+
 
                     </div>
+                    <div class="item item4">
+                        <div class="c-img">
+                            <img src="images/american-coffee.jpg" alt="Image of American Coffee" width="150"
+                                height="150" alt="Picture of American Coffee" title="American Coffee">
+                        </div>
+                        <div class="details">
+                            <div class="name-price">
+                                <span><strong>American Maple Bourbon Latte</strong></span><br>
+                                <span>$4.99</span>
+                            </div>
+                        
 
-                    <div class="phoneBox">
-                        <label for="phone">Contact no</label> <br>
-                        <input type="tel" id="phone" placeholder="Example:- username@gmail.com" name="phone" required>
-                    </div>
+                            <div class="quantity">
+                                <label for="qty">Quantity</label>
+                                <input type="number" name="order-quantity" id="qty" max="20" value="0" min="0">
+                            </div>
+                        </div>
 
-                </div>
-                <div class="foodBox">
-                    <h2 class="Order-h2">Your Order</h2>
-                    <div class="sandwich-container">
-                        <label for="sandwich">Sandwich</label> <br>
-                        <select name="sandwich" id="sandwich" name="sandwich">
-                            <option value="">Choose your sandwich</option>
-                            <option value="HSS">Himalayan Sunrise Sandwich</option>
-                            <option value="MMS">Marrakech Morning Sandwich</option>
-                            <option value="MST">Mexican Sunrise Torta</option>
-                            <option value="MHBS">Maple House Breakfast Sandwich</option>
-                        </select>
-                       
-                        <label for="sandwich_quantity">Quantity</label> <br>
-                        <input type="number" min="0" max="20" value="0" id="sandwich_quantity" name="sandwich_quantity">
-                    </div>
 
-                    <div class="coffee-container">
-                        <label for="coffee">Coffee</label> <br>
-                        <select name="coffee" id="coffee" name="coffee">
-                            <option value="">Choose your coffee</option>
-                            <option value="HMC">Himalayan Masala Coffee</option>
-                            <option value="MSC">Moroccan Spiced Coffee</option>
-                            <option value="CO">Caf&eacute; de Olla</option>
-                        </select>
-                    
-                        <label for="coffee_quantity">Quantity</label> <br>
-                        <input type="number" min="0" max="20" value="0" id="coffee-quantity" name="coffee_quantity">
-                    </div>
-
-                    <div class="breadBox">
-                        <label for="bread">Bread</label> <br>
-                        <select name="bread" id="bread" name="bread">
-                            <option value="">Choose your bread</option>
-                            <option value="SR">Sel Roti</option>
-                            <option value="HBM">Honey Butter Msemen</option>
-                            <option value="VC">Vanilla Concha</option>
-                            <option value="MPSB">Maple Pecan Sticky Bun</option>
-                        </select>
-                     
-                        <label for="bread_quantity">Quantity</label> <br>
-                        <input type="number" min="0" max="20" value="0" id="bread_quantity" name="bread_quantity">
                     </div>
                 </div>
+                
+            </div>
 
-                <div class="pickupBox">
-                    <h2>Pickup Details</h2>
-                    <div class="date">
-                        <label for="date">Choose Your Pickup Date</label> <br>
-                        <input type="date" id="date" name="pickup_date" required>
-                    </div>
-                    <div class="time">
-                        <label for="time">Choose Your Pickup Time</label> <br>
-                        <input type="time" id="time" name="pickup_time" required>
-                    </div>
+            <aside class=" cont details-container">
+                <h2 class="h2-order">Store Information</h2>
+                <h3>Opening Hours</h3>
+                <span>Monday - Friday : 4 AM - 10 PM</span> <br>
+                <span>Saturday : 7 AM - 8 PM</span>
 
-                    <div class="sp-instruction">
-                        <label for="instructions">Special Instructions(Optional)</label> <br>
-                        <textarea name="instructions" id="instructions"
-                            placeholder="Example:- utensils included, no sweet in chai.." rows="3"
-                            maxlength="100"></textarea>
-                    </div>
+                <hr>
+
+                <h3>Location</h3>
+                <span>3321 Cedar Bay Street,<br>
+                    Green Bay, WI 54216</span>
+
+                <hr>
+                <h3>Contact Information</h3>
+                <span>thecozysip@cafe.com</span> <br>
+                <span>+9108002348</span>
+
+                <hr>
+                <span id="spec"><strong>CLICK ME TO GET 10% of COUPON</strong></span>
+                <button id="coupon-btn">Get Coupon</button>
+            </aside>
+
+
+
+            <div class="cont information-container">
+                <h2 class="h2-order">Customer Information</h2>
+
+                <div class="name">
+                    <label for="cust-name">Full Name</label><br>
+                    <input type="text" name="customer-name" id="cust-name" placeholder="Write your full name">
+                </div>
+                <div class="email">
+                    <label for="email">Email</label><br>
+                    <input type="email" name="customer-email" id="email" placeholder="Example:- cozy@example.com">
+                </div>
+                <div class="phone">
+                    <label for="phone-number">Phone Number</label><br>
+                    <input type="tel" name="phone" id="phone-number" placeholder="Write your phone number">
+                </div>
+                <div class="pickup pick-date">
+                    <label for="pickup-date">Pickup Date</label><br>
+                    <input type="date" name="pickup-date" id="pickup-date">
+                </div>
+                <div class="pickup pick-time">
+                    <label for="pickup-time">Pickup Time</label><br>
+                    <input type="time" name="pickup-time" id="pickup-time">
                 </div>
 
-                <div class="newsbox">
-                    <input type="checkbox" id="news" value="yes" name="news">
-                    <label for="news">Automatically sign me to receive the rewards and discounts from The Cozy
-                        Sip</label>
-                </div>
+                
 
-                <div class="buttonBox">
+                <div class="order-now">
                     <button type="submit">Place Order</button>
                     <button type="reset">Clear Form</button>
                 </div>
 
-            </form>
+            </div>
+
+
+
+
         </section>
     </main>
+
     <footer>
         <div id="footer-links">
             <div>
@@ -156,10 +215,27 @@
             <div class="touch">
                 <h3>Have Any Questions?</h3>
                 <a href="mailto:thecozysip@cafe.com">thecozysip@cafe.com</a>
-                <a href="tel:+9108002348">+9108002348</a>
+                <a href="tel:+91 080 023 448">+9108002348</a>
             </div>
+            <div>
+                <h3>Follow Us</h3>
+
+                <div>
+                    <a href="https://www.facebook.com/">
+                        <img title="Facebook" src="images/facebook-logo.svg" alt="facebook logo" width="60px" />
+                    </a>
+                    <a href="https://www.instagram.com/">
+                        <img title="Instagram" src="images/instagram-logo.svg" alt="instagram logo" width="60px" />
+                    </a>
+                    <a href="https://www.tiktok.com/">
+                        <img title="Tiktok" src="images/tiktok-logo.svg" alt="tiktok logo" width="60" />
+                    </a>
+                </div>
+            </div>
+
             <div class="logo">
-                <img src="images/Cozy Sip Café Mountain Logo.png" alt="Logo of The Cozy Sip" height="200" width="300">
+                <img src="images/cozy-logo.png" alt="Image of logo" title="The Cozy Sip Logo" height="200"
+                    width="300" />
             </div>
         </div>
 
