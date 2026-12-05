@@ -14,7 +14,6 @@
 body{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     margin: 0;
-   background: linear-gradient(to bottom, #eddccb, #fff8ed);
     width: 100%;
   font-family: "Agrave Pro", cursive;
   font-optical-sizing: auto;
@@ -29,12 +28,6 @@ header{
     background-color: #3a2b23;
     color:white;
     z-index: 10;
-}
-
-.cozy-logo {
-    width: 150px;
-    max-width: 100%;
-    height: auto;
 }
 
 /* This is the wrapper class whcih we will be using in all the elements so it will make their width 95% of the screen */
@@ -99,7 +92,6 @@ nav ul li:hover{
     background-color: var(--hovercolor);
 }
 
-/* Linear background on main section */
 /* edit gustavo hernandez beans watermark*/ 
 main{
     background-color: #eadece;
@@ -130,7 +122,6 @@ main{
     text-align: right;
     display: flex;
     flex-direction: column;
-    justify-content: right;
     width: 60%;
     padding: 5px;
 }
