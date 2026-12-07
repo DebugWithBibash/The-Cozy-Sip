@@ -4,8 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Bibash Chaudhary">
+    <meta name="description" content="Pre- Order form for the Cozy Sip">
     <title>Home</title>
+
     <link rel="stylesheet" href="css/styles.css">
+    <script defer src="java.js" ></script>
 </head>
 
 <body>
@@ -18,7 +22,7 @@
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="cafe-menu.html">Menu</a></li>
-                    <li><a href="#">About Us</a></li>
+                    <li><a href=aboutus.html">About Us</a></li>
                     <li><a href="order.html" id="order-btn">Order Now</a></li>
                 </ul>
             </nav>
@@ -26,7 +30,7 @@
     </header>
     <main>
         <hero>
-            <section class="hero-order">
+            <section id="order-hd" class="hero-order">
                 <div>
                     <h1>Pre-Order Your Food</h1>
                     <p>Skip the line and save your time.</p>
@@ -35,7 +39,7 @@
                 </p>
             </section>
         </hero>
-
+<form class="order-form" action="">
         <section class="wrapper order-containers">
             <div class=" cont">
                 <div> <h2 class="h2-order">Your Order</h2></div>
@@ -175,11 +179,11 @@
 
                 <div class="name">
                     <label for="cust-name">Full Name</label><br>
-                    <input type="text" name="customer-name" id="cust-name" placeholder="Write your full name">
+                    <input type="text" name="customer-name" id="cust-name" placeholder="Write your full name" required>
                 </div>
                 <div class="email">
                     <label for="email">Email</label><br>
-                    <input type="email" name="customer-email" id="email" placeholder="Example:- cozy@example.com">
+                    <input type="email" name="customer-email" id="email" placeholder="Example:- cozy@example.com" required>
                 </div>
                 <div class="phone">
                     <label for="phone-number">Phone Number</label><br>
@@ -187,26 +191,23 @@
                 </div>
                 <div class="pickup pick-date">
                     <label for="pickup-date">Pickup Date</label><br>
-                    <input type="date" name="pickup-date" id="pickup-date">
+                    <input type="date" name="pickup-date" id="pickup-date" required>
                 </div>
                 <div class="pickup pick-time">
                     <label for="pickup-time">Pickup Time</label><br>
-                    <input type="time" name="pickup-time" id="pickup-time">
+                    <input type="time" name="pickup-time" id="pickup-time" required>
                 </div>
 
                 
 
                 <div class="order-now">
-                    <button type="submit">Place Order</button>
-                    <button type="reset">Clear Form</button>
+                    <button class="submit" type="submit">Place Order</button>
+                    <button class="reset" type="button">Clear Form</button>
                 </div>
 
             </div>
-
-
-
-
         </section>
+        </form>
     </main>
 
     <footer>
@@ -258,7 +259,7 @@
 
         <span>&copy 2026 Web Programming Group. All Rights Reserved</span>
     </footer>
-
+<a href="#order-hd" class="topp"><p>Top <span>&#8593;</span>
 </body>
 
 </html>

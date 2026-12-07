@@ -1,7 +1,4 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap');
-
-
 @import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 :root{
 
@@ -13,8 +10,12 @@
     --brownBg:brown;
 }
 
+h2{
+    text-shadow: 4px 2px 8px rgba(52, 19, 1, 0.462);
+}
 /* This is the style for body which will have oour main font and background color */
 body{
+    scroll-behavior:smooth;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     margin: 0 auto;
     max-width: 2000px;
@@ -296,9 +297,18 @@ main h2{
 
 }
 
-.order-img :hover{
-    box-shadow: 0 7px 10px rgba(0,0,0,0.5);
+/* hovering effect for order ways and download buttons */
+
+.order-img img, #download_app button{
+    transition: all 0.2s ease;
+    
 }
+.order-img img:hover, #download_app button:hover{
+    box-shadow: 0 7px 10px rgba(0,0,0,0.5);
+    transform: scale(1.1);
+}
+
+
 
 /* Styling the figcaption which is below the picture on how to enjoy the cozy sip */
 .photo figcaption{
@@ -327,6 +337,104 @@ main h2{
     text-decoration: none;
     color: black;
 }
+
+/* This is styling for downlaod our app on phone or playstore */
+#download_app{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;   
+    padding: 20px;
+    gap: 20%;
+}
+
+#download_app section:first-child img{
+    transform:rotate(10deg);
+}
+#download_app section:last-child{
+    padding: 10px;
+}
+
+#download_app section:last-child h2{
+    text-align: center;
+}
+
+#download_app h2 + p{
+    font-size: 1.6rem;
+}
+
+.download-words div p{
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+}
+
+section [class $="-buttons" ]{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 80px;
+    padding: 0 40px;
+    
+}
+#download_app button{
+    display: flex;
+    color: white;
+    background-color: black;
+    border-radius: 8px;
+    padding: 8px 10px;
+    border: white;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+/* Weekly Schedule table for homepage */
+table caption{
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+table{
+    width: 100%;
+    
+}
+
+table td , .storehours, thead th{
+     border: 1px solid brown;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+
+tbody td{
+    border: 1px solid burlywood;
+    padding: 18px 20px;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+.storehours{
+    margin:30px auto;
+    background-color:transparent;
+    text-align: center;
+    box-shadow : 0 6px 8px rgba(0, 0, 0 , 0.4);
+    
+}
+
+tbody tr:last-child{
+    background-color: #f8e3df;
+}
+
+thead{
+    background-color: #6b3e26;
+    color: white;
+}
+
+thead th{
+    font-size: 1.3rem;
+}
 /* This acts as a wrapper for the review section */
 .review-wrapper{
     text-align: center;
@@ -341,6 +449,7 @@ main h2{
     grid-template-columns: repeat(5, 450px);
     gap: 20px;
     overflow-x: auto;
+    scrollbar-width: none;
     
 }
 
@@ -448,6 +557,32 @@ footer > span{
 }
 
 
+/* TOp arrow */
+
+.topp{
+    display: flex;
+    font-size: 1.4rem;
+    gap: 3px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid brown;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    position: fixed;
+    bottom: 10px;
+    background-color: brown;
+    right: 10px;
+    cursor: pointer;
+    color: white;
+   
+}
+
+a [href=".heading"]{
+     text-decoration: none;
+
+}
+
 
 /* ---------order.html styles by Bibash ------------------------ */
 
@@ -492,11 +627,6 @@ h2[class="h2-order"]{
     color: white;
 }
 
-table{
-    width: 80%;
-    margin: 0 auto;
-    border: 1px solid brown;
-}
 
 
 /* using grid for seperating three different portions */
