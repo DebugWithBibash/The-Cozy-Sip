@@ -1,3 +1,4 @@
+//By Gustavo
 const buttons = document.querySelectorAll(".filter-btn");
 const cards = document.querySelectorAll(".item-card");
 
@@ -20,3 +21,25 @@ for(let i = 0; i < buttons.length; ++i) {
         }
 });
 }
+
+//By Bibash
+//For the confirm notification after user hits submit button now
+const submitBtn = document.querySelector(".submit")
+const resetBtn = document.querySelector(".reset")
+const orderForm = document.querySelector(".order-form")
+
+submitBtn.addEventListener("click", () => {
+    alert("Your order has been placed and will be ready in 10 minutes. Thank your ordering from The Cozy Sip. Have a great day.")
+}) 
+
+
+//Decision to either clear the form or not
+resetBtn.addEventListener("click", () => {
+
+    const answer = confirm("Are you sure want to clear the form?");
+
+    if (answer) {
+        orderForm.reset();
+        alert("Your preOrder form has been cleared. Thank you visiting The Cozy Sip.")
+    }   
+})
