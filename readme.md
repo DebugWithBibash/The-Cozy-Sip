@@ -13,12 +13,13 @@ Images
     All the images and logo are generated from AI(Chatgpt and Gemini). However, the styling and HTML file is completed by the group members themselves with the help of tutor, MDN website and presentation from the class.
 
 
-Selector Type (For index.html and order.html)
+Selector Type (For index.html and order.html) and their page number
 
-a) Element Selector :-    h2, body , header, footer, main   => line no :-  13-36, 50-57, 101-106
-b) Class Selector :-   .wrapper, .heading, .    => line no:- 39-48, 
-c) ID Selector:- #order-btn,    => 88-98,
+a) Element Selector :-    h2 body header(13-36, 50-57,), footer(50-57), main(101-106), p(179-183), table(399- 402), thead(430, 433)
+b) Class Selector :-   .wrapper, .heading(39-47), .hero(110,119), .storeTitle, .storeTitle .links(122-173), .card(188-197), .price, .prices(251-260), .orderfont(269-273), .order-ways(279-285), .photo(288-296), .order-img(321,325), .storehours(418, 424), .reviewwrapper, .review, .reviews(439-454)
+c) ID Selector:- #order-btn(88-98), #download_app(342-348), 
 
 
 Display Properties:-
 a) Flexbox:- Navbar
+b) Grid:- about Story

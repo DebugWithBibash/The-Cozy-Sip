@@ -48,12 +48,13 @@ header{
 }
 /* design for footer */
 footer{
-    width: 100%;
+    display: grid;
+    grid-template-rows: auto auto;
+    font-family: "PT Sans", sans-serif;
+    height: auto;
     box-sizing: border-box;
-    padding: 10px;
     background-color: #3a2b23;
-    color: white;
-    min-height: 200px;
+    color: var(--goldcolor);
 }
 
 /* Type selector ul to make links horizontally align and in the center of the section box */
@@ -103,9 +104,6 @@ main{
     background-image: url("../images/watermark-beans.png");
     background-size: 900px auto;
     background-repeat: repeat;
-}
-/* main section */
-main{
     box-sizing: border-box;
 }
 
@@ -490,16 +488,6 @@ p[class=person]{
     margin: 0 0 10px 0;
 }
 
-/* This controls the all the two section links and span inside the footer as grid*/
-footer{
-    display: grid;
-    grid-template-rows: auto auto;
-    font-family: "PT Sans", sans-serif;
-    height: auto;
-    box-sizing: border-box;
-    background-color: #3a2b23;
-    color: var(--goldcolor);
-}
 
 /* This moves the allright reserved to the right of the footer */
 footer > span{
@@ -677,9 +665,6 @@ span + button:hover{
     transform: scale(1.04);
 }
 .information-container{
-    width: 70%;
-    justify-self: center;
-    grid-column: 1/-1;
     margin-bottom: 20px;
 }
 .details-container, #checkout-cont{
