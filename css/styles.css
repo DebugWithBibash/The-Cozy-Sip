@@ -12,6 +12,7 @@
 
 h2{
     text-shadow: 4px 2px 8px rgba(52, 19, 1, 0.462);
+    text-align: center;
 }
 /* This is the style for body which will have oour main font and background color */
 body{
@@ -174,8 +175,8 @@ main{
     box-sizing: border-box;
 }
 
-/* Styling the senteneces below the name of the store */
-.small p{
+/* setting font size for all p */
+p{
     line-height: 1.5;
     font-size: 1.3rem;
     margin: 8px 0;
@@ -299,11 +300,13 @@ main h2{
 
 /* hovering effect for order ways and download buttons */
 
-.order-img img, #download_app button{
+.order-img img, #download_app button , 
+hero > section > div > h1 + span{
     transition: all 0.2s ease;
     
 }
-.order-img img:hover, #download_app button:hover{
+.order-img img:hover, #download_app button:hover, 
+hero > section > div > h1 + span:hover{
     box-shadow: 0 7px 10px rgba(0,0,0,0.5);
     transform: scale(1.1);
 }
@@ -600,7 +603,7 @@ a [href=".heading"]{
     height: 20vh;
     padding: 40px;
     background-image: linear-gradient(to right, black, transparent 60%),
-    url("../images/Warm\ Cafe\ Latte\ and\ Croissant\ Scene.png");
+    url("../images/Cozy\ Café\ Feast\ with\ Golden\ Treats.png");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: right;
@@ -608,6 +611,7 @@ a [href=".heading"]{
     position: relative;
     margin-bottom: 20px;
 }
+
 
 
 .order-containers h2, .order-containers h3, .order-containers p, .hero-order  h1, .hero-order p{
@@ -947,3 +951,72 @@ span + button:hover{
     font-size: larger;
     font-weight: 600;
 }
+
+
+/* ABout Us page */
+.hero-aboutus{
+    color: var(--goldcolor);
+    display: flex;
+    justify-content:left;
+    min-height: 75vh;
+    padding: 40px;
+    background-image: linear-gradient(to bottom, black, transparent 60%), url(../images/Three\ founders.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#about-hd  > div {
+    width: 100%;
+    text-align: center;
+    font-size: 3rem;
+
+}
+
+#about-hd  span, #about-hd  h1{
+    margin: 0;
+}
+
+#about-hd > div > h1 + span{
+    border: 1px solid white;
+    font-size: 2rem;
+    padding: 0 20px;
+    background-color: brown;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+article > div >p{
+    font-size: 1.4rem;
+    line-height: 1.6;
+}
+
+.about-cafe div{
+    float: left;
+    margin-right: 30px;
+    width: 40%;
+}
+
+.about-cafe div{
+    position: relative;
+    width: 40%;
+    min-height: 400px;
+}
+
+.about-cafe div img{
+    position: absolute;
+}
+.about-cafe div img:first-child{
+    z-index: 1;
+}
+.about-cafe div img:nth-child(2){
+    z-index: 2;
+    right: 10px;
+}
+.about-cafe div img:last-child{
+    z-index: 3;
+    top: 50px;
+    left: 70px;
+}
+
+
+
