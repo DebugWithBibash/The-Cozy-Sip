@@ -48,12 +48,13 @@ header{
 }
 /* design for footer */
 footer{
-    width: 100%;
+    display: grid;
+    grid-template-rows: auto auto;
+    font-family: "PT Sans", sans-serif;
+    height: auto;
     box-sizing: border-box;
-    padding: 10px;
     background-color: #3a2b23;
-    color: white;
-    min-height: 200px;
+    color: var(--goldcolor);
 }
 
 /* Type selector ul to make links horizontally align and in the center of the section box */
@@ -103,9 +104,6 @@ main{
     background-image: url("../images/watermark-beans.png");
     background-size: 900px auto;
     background-repeat: repeat;
-}
-/* main section */
-main{
     box-sizing: border-box;
 }
 
@@ -490,16 +488,6 @@ p[class=person]{
     margin: 0 0 10px 0;
 }
 
-/* This controls the all the two section links and span inside the footer as grid*/
-footer{
-    display: grid;
-    grid-template-rows: auto auto;
-    font-family: "PT Sans", sans-serif;
-    height: auto;
-    box-sizing: border-box;
-    background-color: #3a2b23;
-    color: var(--goldcolor);
-}
 
 /* This moves the allright reserved to the right of the footer */
 footer > span{
@@ -949,71 +937,205 @@ span + button:hover{
     font-weight: 600;
 }
 
-
-/* ABout Us page */
-.hero-aboutus{
-    color: var(--goldcolor);
-    display: flex;
-    justify-content:left;
-    min-height: 75vh;
-    padding: 40px;
-    background-image: linear-gradient(to bottom, black, transparent 60%), url(../images/Three\ founders.png);
-    background-repeat: no-repeat;
-    background-size: cover;
+/* About us by Wijdane */
+/* ---------------- About Us page ---------------- */
+.about-page {
+    color: #3a2b23;
 }
-
-#about-hd  > div {
-    width: 100%;
+.about-hero {
     text-align: center;
-    font-size: 3rem;
-
+    padding: 85px 20px;
+    color: #fff3df;
+    background: linear-gradient(rgba(40, 26, 18, 0.72), rgba(40, 26, 18, 0.72)),
+                url("../images/backgroundcoffee.jpg") center/cover no-repeat;
 }
-
-#about-hd  span, #about-hd  h1{
+.about-hero h1 {
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    margin: 10px 0;
+}
+.about-hero > p:last-child {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: 12px auto;
+    line-height: 1.7;
+}
+.about-eyebrow {
+    color: #a44522;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin: 0 0 12px;
+}
+.about-hero .about-eyebrow {
+    color: #f0c093;
+}
+.about-story, .about-coffee, .about-menu-note, .about-sponsors, .about-visit {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 24px;
+}
+.about-story {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+.about-page h2 {
+    color: #3a2b23;
+    text-decoration: none;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin: 0 0 18px;
+}
+.about-page p {
+    line-height: 1.8;
+}
+.about-copy p:not(.about-eyebrow) {
+    margin: 12px 0;
+}
+.about-highlight {
+    background: #f0dfcd;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    border: 1px solid #d8b99b;
+}
+.about-highlight-mark {
+    font-size: 3rem;
+}
+.about-highlight h3 {
+    font-size: 1.5rem;
+    margin: 12px 0;
+}
+.about-highlight p {
     margin: 0;
 }
-
-#about-hd > div > h1 + span{
-    border: 1px solid white;
+.about-coffee {
+    max-width: none;
+    background: #fff8ed;
+    text-align: center;
+}
+.about-coffee > p:not(.about-eyebrow) {
+    max-width: 820px;
+    margin: 0 auto 30px;
+}
+.coffee-features {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+.coffee-features article, .sponsor-card {
+    background: #fff;
+    border: 1px solid #e0cbb6;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(58, 43, 35, 0.07);
+}
+.coffee-features h3, .sponsor-card h3 {
+    color: #7b3116;
+    margin: 0 0 10px;
+}
+.coffee-features p, .sponsor-card p {
+    margin: 0;
+}
+.about-menu-note {
+    text-align: center;
+}
+.about-menu-note p, .sponsors-intro {
+    max-width: 760px;
+    margin: 0 auto 25px;
+}
+.about-menu-link {
+    display: inline-block;
+    background: #a44522;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 9px;
+    margin-top: 12px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.about-menu-link:hover {
+    background: #7b3116;
+    transform: translateY(-2px);
+}
+.about-sponsors {
+    max-width: none;
+    background: #f0dfcd;
+    text-align: center;
+}
+.sponsor-grid {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    text-align: center;
+}
+.sponsor-icon {
+    display: inline-block;
+    color: #a44522;
     font-size: 2rem;
-    padding: 0 20px;
-    background-color: brown;
-    border-radius: 10px;
-    cursor: pointer;
+    margin-bottom: 12px;
+}
+.sponsor-card {
+    padding: 32px 25px;
+}
+.sponsor-role {
+    color: #a44522;
+    font-weight: bold;
+    margin: 0 0 12px !important;
+}
+.about-visit {
+    text-align: center;
+}
+.about-address {
+    font-weight: bold;
 }
 
-article > div >p{
-    font-size: 1.4rem;
-    line-height: 1.6;
+/* Photo gallery on the About Us page */
+.about-gallery {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 24px;
+    text-align: center;
 }
-
-.about-cafe div{
-    float: left;
-    margin-right: 30px;
-    width: 40%;
+.about-gallery-intro {
+    max-width: 760px;
+    margin: 0 auto 28px;
 }
-
-.about-cafe div{
-    position: relative;
-    width: 40%;
-    min-height: 400px;
+.about-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    text-align: left;
 }
-
-.about-cafe div img{
-    position: absolute;
+.about-photo {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 5px 16px rgba(58, 43, 35, 0.12);
 }
-.about-cafe div img:first-child{
-    z-index: 1;
+.about-photo-wide {
+    grid-column: span 2;
 }
-.about-cafe div img:nth-child(2){
-    z-index: 2;
-    right: 10px;
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
 }
-.about-cafe div img:last-child{
-    z-index: 3;
-    top: 50px;
-    left: 70px;
+.about-photo-wide img {
+    height: 300px;
 }
-
-
+.about-photo figcaption {
+    padding: 13px 15px;
+    color: #5b4031;
+    line-height: 1.5;
+    font-size: 0.98rem;
+}
 
