@@ -831,7 +831,7 @@ p[class ~="color-brown"], span[class ~="color-brown"]{
     background-image:
     linear-gradient(to top, #eadece, transparent 20%),
     url("../images/cozy-cafe.jpg");
-    padding: 150px 0 350px;
+    padding: 10px 0 350px;
     color:var(--goldcolor);
     text-align: center;
     font-weight: bold;
