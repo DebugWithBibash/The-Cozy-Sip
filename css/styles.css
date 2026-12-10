@@ -795,6 +795,9 @@ div[class="logo-aside"]{
     gap: 10px;
 }
 
+.order-form input:focus{
+    outline: 1px solid brown;
+}
 /* For cart */
 .cart-items, .totalline{
     display: flex;
