@@ -945,6 +945,7 @@ p[class ~="color-brown"], span[class ~="color-brown"]{
     max-width: 100%;
     height: auto;
     margin: 0 auto;
+    clear: both;
 }
 
 
