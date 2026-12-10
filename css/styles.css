@@ -341,15 +341,14 @@ hero > section > div > h1 + span:hover{
 
 /* This is styling for downlaod our app on phone or playstore */
 #download_app{
-    display: flex;
-    justify-content: space-between;
     width: 80%;   
     padding: 20px;
-    gap: 20%;
 }
 
 #download_app section:first-child img{
     transform:rotate(10deg);
+    float: left;
+    margin-right: 30%;
 }
 #download_app section:last-child{
     padding: 10px;
