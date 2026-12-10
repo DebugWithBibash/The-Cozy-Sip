@@ -616,16 +616,6 @@ a [href=".heading"]{
     font-size: 1.2rem;
 }
 
-h2[class="h2-order"]{
-    margin-bottom: 20px;
-    text-align: center;
-    background-color: brown;
-    border-radius: 10px;
-    color: white;
-}
-
-
-
 /* using grid for seperating three different portions */
 .order-containers{
     display: grid;
@@ -641,18 +631,6 @@ h2[class="h2-order"]{
     padding: 20px;
 }
 
-span + button{
-    margin-top: 5px;
-    padding: 10px 30px;
-    border-radius: 10px;
-    cursor: pointer;
-    border: 2px solid #8B1E2D;
-    background-color: var(--darkbrown);
-    color: white;
-    font-size: 1rem;
-    transition: transform 0.2s ease-in;
-}
-
 #spec{
     background-color: var(--darkbrown);
     color: white;
@@ -660,15 +638,15 @@ span + button{
     margin-top: 10px;
 }
 
-span + button:hover{
-    background-color: var(--hovercolor);
-    transform: scale(1.04);
-}
 .information-container{
     margin-bottom: 20px;
 }
 .details-container, #checkout-cont{
     height: 500px;
+}
+
+.details-container span{
+    padding: 0 60px;
 }
 
 .information-container label{
@@ -794,6 +772,51 @@ span + button:hover{
 .c-img img{
     border-radius: 10px;
 }
+
+.cont > div:first-child{
+    display: flex;
+    background-color: var(--brownBg);
+    align-items: center;
+    border-radius: 10px;
+    color: white;
+    gap: 10px;
+    padding: 0 10px;
+    margin-bottom: 30px;
+}
+
+.cont > div:first-child img{
+    filter: invert(1);
+}
+
+div[class="logo-aside"]{
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+/* For cart */
+.cart-items, .totalline{
+    display: flex;
+    justify-content: space-between;
+   padding: 0px 30px;
+}
+
+p[class ~="color-brown"], span[class ~="color-brown"]{
+    color: var(--brownBg);
+}
+
+#checkout-cont{
+    position: relative;   
+
+}
+
+#checkout-cont > p{
+    position: absolute;
+    bottom:10px;
+    left: 20%;
+}
+
 
 
 /* CSS By Gustavo For Menu */
