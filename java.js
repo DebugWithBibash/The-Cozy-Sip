@@ -27,9 +27,10 @@ for(let i = 0; i < buttons.length; ++i) {
 const submitBtn = document.querySelector(".submit")
 const resetBtn = document.querySelector(".reset")
 const orderForm = document.querySelector(".order-form")
+const customer = document.querySelector("#cust-name")
 
-submitBtn.addEventListener("click", () => {
-    alert("Your order has been placed and will be ready in 10 minutes. Thank your ordering from The Cozy Sip. Have a great day.")
+orderForm.addEventListener("submit", () => {
+    alert(`${customer.value}, your order has been placed and will be ready in 10 minutes. Thank your ordering from The Cozy Sip. Have a great day.`)
 }) 
 
 
