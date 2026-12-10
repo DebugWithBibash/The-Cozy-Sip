@@ -498,7 +498,8 @@ footer > span{
 
 #footer-links{
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+
+    grid-template-areas: "links location question follow logo";
     gap: 60px;
     padding: 40px 90px;
     justify-content: center;    
@@ -508,6 +509,22 @@ footer > span{
     display: flex;
     flex-direction: column;
     gap: 20px;
+}
+
+#footer-links >div:first-child{
+    grid-area: links;
+}
+#footer-links >div:nth-child(2){
+    grid-area: location;
+}
+#footer-links >div:nth-child(3){
+    grid-area: question;
+}
+#footer-links >div:nth-child(4){
+    grid-area: follow;
+}
+#footer-links >div:last-child{
+    grid-area: logo;
 }
 
 /* Increased space between each line makes the address look more better */
@@ -537,7 +554,9 @@ footer > span{
 }
 @media (max-width:1100px) {
     #footer-links {
-        grid-template-columns: repeat(2, 2fr);
+        grid-template-areas: "links location"
+        "question follow"
+        "logo logo";
     }
 }
 
