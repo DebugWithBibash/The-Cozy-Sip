@@ -10,18 +10,18 @@
     --brownBg:brown;
 }
 
-h2{
+h2,dt{
     text-shadow: 4px 2px 8px rgba(52, 19, 1, 0.462);
     text-align: center;
 }
 /* This is the style for body which will have oour main font and background color */
 body{
     scroll-behavior:smooth;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   
     margin: 0 auto;
     max-width: 2000px;
   font-family: "Agrave Pro", cursive;
-  font-optical-sizing: auto;
+
   font-style: normal;
 }
 
@@ -257,7 +257,7 @@ main h2{
     font-size: large;
     color:#6b3e26;
 }
- .pricess{
+.pricess{
     display: flex;
     align-items: center;
     gap: 10px;
@@ -270,11 +270,11 @@ main h2{
 }
 
 /* We are centering the how to order sentence */
-.orderfont{
+/* .orderfont{
     margin:0;
     
     text-align: center;
-}
+} */
 
 .orderfont h2{
     margin-bottom: 0px;
@@ -347,6 +347,10 @@ hero > section > div > h1 + span:hover{
     width: 80%;   
     padding: 20px;
     display: flow-root;
+}
+
+.download-buttons a{
+    text-decoration: none;
 }
 
 #download_app section:first-child img{
@@ -1027,7 +1031,7 @@ p[class ~="color-brown"], span[class ~="color-brown"]{
     gap: 45px;
     align-items: center;
 }
-.about-page h2 {
+.about-page h2, dt {
     color: #3a2b23;
     text-decoration: none;
     font-size: clamp(1.8rem, 4vw, 2.6rem);
