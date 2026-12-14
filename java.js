@@ -30,7 +30,7 @@ const orderForm = document.querySelector(".order-form")
 const customer = document.querySelector("#cust-name")
 
 orderForm.addEventListener("submit", () => {
-    alert(`${customer.value}, your order has been placed and will be ready in 10 minutes. Thank your ordering from The Cozy Sip. Have a great day.`)
+    alert(`${customer.value}, your order has been placed and will be ready in 10 minutes. Thank you for ordering from The Cozy Sip. Have a great day.`)
 }) 
 
 
