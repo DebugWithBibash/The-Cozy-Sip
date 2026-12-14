@@ -307,7 +307,7 @@ hero > section > div > h1 ~ span{
     
 }
 .order-img img:hover, #download_app button:hover, 
-hero > section > div > h1 + span:hover{
+.hero > section > div > h1 + span:hover{
     box-shadow: 0 7px 10px rgba(0,0,0,0.5);
     transform: scale(1.1);
 }
@@ -428,7 +428,7 @@ tbody td{
 }
 
 tbody tr:last-child{
-    background-color: #f8e3df;
+    background-color: #a92e1645;
 }
 
 thead{
@@ -654,12 +654,12 @@ a [href=".heading"]{
     padding: 20px;
 }
 
-#spec{
-    background-color: var(--darkbrown);
-    color: white;
-    font-size: 1.2rem;
-    margin-top: 10px;
-}
+
+
+
+
+
+
 
 .information-container{
     margin-bottom: 20px;
