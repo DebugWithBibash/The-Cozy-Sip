@@ -21,9 +21,11 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition
 
 JAVASCRIPT
 
-    Cafe-Menu Page:- Gustavo added a javascript for menu page. Whenever someonce clicks on the name of the country, it shows fod only from that country.
+    Cafe-Menu Page:- Gustavo added a javascript for menu page. Whenever someonce clicks on the name of the country, it shows food only from that country.
     Order page:- Bibash added a javascript for order page. Whenever someone places order, it shows an alert. If someone tries to clear form, it asks for conformation first by using if else condition and clears the form only if user clicks OK.
 
+FONTS
+    We use google Fonts for the main font.
 
 CSS MAP
 
