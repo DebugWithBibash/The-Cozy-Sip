@@ -15,6 +15,9 @@ Images
 
 Gustavo took help from the tutor regarding his CSS design such as using mask, linear-gradient, media query for the footer and javascript for Cafe-menu page.
 Bibash took help from MDN website and Youtube(Code with Harry) about transition and transform(scale and translate)
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/translateY
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-delay
 
 JAVASCRIPT
 
